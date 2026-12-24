@@ -1,0 +1,9 @@
+*.[pP][bB][iI][xX]
+~$*
+*.tmp
+*.bak
+*.pbix.autosave
+.pbi/
+.DS_Store
+Thumbs.db
+desktop.ini
